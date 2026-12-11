@@ -389,30 +389,7 @@ section.block.tinted { background: var(--bg-2); }
 .plans-note { color: var(--ink-3); margin-top: 1rem; }
 @media (max-width: 600px) { .plans { grid-template-columns: 1fr; } }
 
-/* TestFlight sign-up */
-.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
-.nav-beta { color: var(--accent-ink); font-weight: 600; }
-.beta {
-  position: relative; width: min(560px, 100%); display: grid; gap: .8rem; text-align: left;
-  background: var(--surface); border-radius: var(--radius); padding: 1.6rem 1.7rem; box-shadow: var(--shadow);
-}
-.beta::after { content: ""; position: absolute; inset: 7px; border: 1.2px dashed var(--stitch); border-radius: calc(var(--radius) - 6px); pointer-events: none; opacity: .7; }
-.beta > * { position: relative; z-index: 1; }
-.beta p { color: var(--ink-2); font-size: .97rem; }
-.beta-row { display: flex; gap: .6rem; }
-.beta input[type="email"] {
-  flex: 1; min-width: 0; padding: .8rem 1.1rem; border-radius: 999px; border: 1px solid var(--line);
-  background: var(--bg); color: var(--ink); font: 1rem/1.2 var(--sans);
-}
-.beta input[type="email"]:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
-.beta button[disabled] { opacity: .6; cursor: progress; }
-.beta-status:empty { display: none; }
-.beta-status { font-weight: 600; }
-.beta[data-state="done"] .beta-status { color: #3E7B4F; }
-.dark .beta[data-state="done"] .beta-status { color: #8FD0A0; }
-.beta[data-state="failed"] .beta-status { color: #B3412C; }
-.dark .beta[data-state="failed"] .beta-status { color: #F09A84; }
-@media (max-width: 480px) { .beta-row { flex-direction: column; } .beta-row .btn { justify-content: center; } }
+.nav-get { color: var(--accent-ink); font-weight: 600; }
 
 /* Vintage teaser: the aged wallet is revealed right of the line; the range covers the screen. */
 .wear-block { margin-top: clamp(4rem, 9vw, 6.5rem); }
